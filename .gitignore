@@ -20,19 +20,34 @@ dist/
 !.env.example
 *.pem
 *.key
+kaggle.json
 
 # Datasets, trained weights, and generated results
-data/
+# (folder contents ignored; .gitkeep files keep the folder layout in git)
+data/**
+!data/**/
+!data/**/.gitkeep
 datasets/
-runs/
+runs/**
+!runs/.gitkeep
 outputs/
 checkpoints/
-weights/
+weights/**
+!weights/.gitkeep
 *.pt
 *.pth
 *.onnx
 *.engine
 *.tflite
+
+# Survey raw responses: NEVER commit (IRB confidentiality)
+survey/raw/**
+!survey/raw/.gitkeep
+
+# Personal drafts / documents with personal info
+*.docx
+*.pdf
+!docs/references/*.pdf
 
 # Editors and operating system files
 .idea/

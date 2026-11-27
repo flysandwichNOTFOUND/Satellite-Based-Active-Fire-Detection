@@ -1,0 +1,16 @@
+name: aar2026
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - rasterio
+  - pip:
+      # RTX 50-series (Blackwell) needs CUDA 12.8+ builds of PyTorch.
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      # Pinned to the +cu128 builds: unpinned, pip picks the newer CPU-only wheel from PyPI.
+      - torch==2.11.0+cu128
+      - torchvision==0.26.0+cu128
+      - setuptools<82
+      - -r requirements.txt
+      - -e .

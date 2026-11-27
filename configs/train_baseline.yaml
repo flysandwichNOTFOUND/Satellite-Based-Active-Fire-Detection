@@ -1,0 +1,10 @@
+# Initial YOLOv8n run (Jan 12-16)
+model: yolov8n.pt
+data: configs/data_af.yaml
+epochs: 100
+imgsz: 640
+batch: 16        # adjust to fit 16 GB VRAM
+device: 0
+seed: 42
+project: runs
+name: baseline

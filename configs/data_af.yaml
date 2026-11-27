@@ -1,0 +1,7 @@
+# Ultralytics dataset config for active-fire (AF) detection
+path: ../data/yolo
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: fire

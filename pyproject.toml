@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "firedetect"
+version = "0.1.0"
+description = "YOLOv8n active-fire detection on TS-SatFire satellite imagery"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
